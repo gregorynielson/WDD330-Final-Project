@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Attributes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet"> -->
+    <script src="scripts/main.js" type="module"></script>
+    <script src="scripts/setup.js" type="module"></script>
+</head>
+
+<body>
+    <header class="main-header"></header>
+    <main class="setup-page">
+        <h1>Setup the Simulator</h1>
+        <h2>Configure Your Driver</h2>
+        <h2>Setup Your Car</h2>
+        <h2>Select The Track</h2>
+        <section>
+            
+            <form class="config-driver">
+                <div class="range-name">
+                    <label for="name">Driver Name</label>
+                    <input type="text" id="name">
+                </div>
+                <div class="range">
+                    <label for="acceleration">Acceleration</label>
+                    <input type="range" class="driver-stats" id="acceleration" list="steps" min="1" max="5" value="3"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>3</output>
+                    <datalist id="steps">
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                    </datalist>
+                </div>
+                <div class="range">
+                    <label for="braking">Braking</label>
+                    <input type="range" class="driver-stats" id="braking" list="steps" min="1" max="5" value="3"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>3</output>
+                    <datalist id="steps">
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                    </datalist>
+                </div>
+                <div class="range">
+                    <label for="corner">Cornering</label>
+                    <input type="range" class="driver-stats" id="corner" list="steps" min="1" max="5" value="3"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>3</output>
+                    <datalist id="steps">
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                    </datalist>
+                </div>
+                <div class="range">
+                    <label for="consistent">Consistency</label>
+                    <input type="range" class="driver-stats" id="consistent" list="steps" min="1" max="5" value="3"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>3</output>
+                    <datalist id="steps">
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                    </datalist>
+                </div>
+                <p class="points-left"></p>
+            </form>
+        </section>
+        <section>
+            <form class="setup-car">
+                <div class="range">
+                    <label for="fwing">Front Wing</label>
+                    <input type="range" class="car-stats" id="fwing" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <div class="range">
+                    <label for="rwing">Rear Wing</label>
+                    <input type="range" class="car-stats" id="rwing" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <div class="range">
+                    <label for="fsusp">Front Suspension</label>
+                    <input type="range" class="car-stats" id="fsusp" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <div class="range">
+                    <label for="rsusp">Rear Suspension</label>
+                    <input type="range" class="car-stats" id="rsusp" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <div class="range">
+                    <label for="height">Ride Height</label>
+                    <input type="range" class="car-stats" id="height" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <div class="range">
+                    <label for="fpress">Front Tire Pressure</label>
+                    <input type="range" class="car-stats" id="fpress" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <div class="range">
+                    <label for="rpress">Rear Tire Pressure</label>
+                    <input type="range" class="car-stats" id="rpress" min="1" max="10" value="5"
+                        oninput="this.nextElementSibling.value = this.value">
+                    <output>5</output>
+                </div>
+                <p>Tire Compound:</p>
+                <div class="radio-group">
+                    <label for="soft" class="radio-button">
+                        <span>Soft</span>
+                        <input type="radio" class="car-stats" id="soft" value="1">
+                    </label>
+                    
+                    <label for="medium" class="radio-button">
+                        <span>Medium</span>
+                        <input type="radio" class="car-stats" id="medium" value="2">
+                    </label>
+                    
+                    <label for="hard" class="radio-button">
+                        <span>Hard</span>
+                        <input type="radio" class="car-stats" id="hard" value="3">
+                    </label>
+                    
+                    <label for="wet" class="radio-button">
+                        <span>Wet</span>
+                        <input type="radio" class="car-stats" id="wet" value="4">
+                    </label>
+                    
+                </div>
+                
+            </form>
+        </section>
+        <section>
+            <form class="selector">
+                <select id="track-select">
+                    <option value="">Choose a track</option>
+                </select>
+            
+            </form>
+        </section>
+        <button type="button" class="starter" id="go-button">Run Simulation</button>
+    </main>
+    <footer class="main-footer"></footer>
+</body>
+
+</html>

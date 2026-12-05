@@ -1,0 +1,650 @@
+{
+    "australia": {
+        "dry": {
+            "frontWing": 4,
+            "rearWing": 2,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 3,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 4,
+            "rearWing": 3,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "china": {
+        "dry": {
+            "frontWing": 6,
+            "rearWing": 4,
+            "frontSuspension": 9,
+            "rearSuspension": 1,
+            "rideHeight": 5,
+            "frontPressure": 6,
+            "rearPressure": 2,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 3,
+            "rearWing": 3,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 5,
+            "frontPressure": 16,
+            "rearPressure": 2,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "japan": {
+        "dry": {
+            "frontWing": 6,
+            "rearWing": 2,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 2,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 6,
+            "rearWing": 5,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 8,
+            "rearPressure": 2,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "bahrain": {
+        "dry": {
+            "frontWing": 5,
+            "rearWing": 5,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 5,
+            "frontPressure": 8,
+            "rearPressure": 1,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 5,
+            "rearWing": 5,
+            "frontSuspension": 9,
+            "rearSuspension": 4,
+            "rideHeight": 5,
+            "frontPressure": 6,
+            "rearPressure": 1,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "saudi-arabia": {
+        "dry": {
+            "frontWing": 2,
+            "rearWing": 1,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 7,
+            "rearPressure": 4,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 2,
+            "rearWing": 2,
+            "frontSuspension": 9,
+            "rearSuspension": 4,
+            "rideHeight": 4,
+            "frontPressure": 5,
+            "rearPressure": 4,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "miami": {
+        "dry": {
+            "frontWing": 2,
+            "rearWing": 2,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 9,
+            "rearPressure": 3,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 2,
+            "rearWing": 2,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 4,
+            "frontPressure": 6,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "imola": {
+        "dry": {
+            "frontWing": 7,
+            "rearWing": 6,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 5,
+            "frontPressure": 3,
+            "rearPressure": 2,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 5,
+            "rearWing": 4,
+            "frontSuspension": 8,
+            "rearSuspension": 4,
+            "rideHeight": 6,
+            "frontPressure": 3,
+            "rearPressure": 2,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "monaco": {
+        "dry": {
+            "frontWing": 10,
+            "rearWing": 10,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 1,
+            "rearPressure": 1,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 10,
+            "rearWing": 10,
+            "frontSuspension": 9,
+            "rearSuspension": 4,
+            "rideHeight": 5,
+            "frontPressure": 2,
+            "rearPressure": 1,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "spain": {
+        "dry": {
+            "frontWing": 7,
+            "rearWing": 6,
+            "frontSuspension": 9,
+            "rearSuspension": 3,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 1,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 7,
+            "rearWing": 6,
+            "frontSuspension": 9,
+            "rearSuspension": 4,
+            "rideHeight": 4,
+            "frontPressure": 8,
+            "rearPressure": 4,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "canada": {
+        "dry": {
+            "frontWing": 4,
+            "rearWing": 4,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 6,
+            "frontPressure": 9,
+            "rearPressure": 3,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 4,
+            "rearWing": 3,
+            "frontSuspension": 9,
+            "rearSuspension": 3,
+            "rideHeight": 5,
+            "frontPressure": 7,
+            "rearPressure": 2,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "austria": {
+        "dry": {
+            "frontWing": 4,
+            "rearWing": 2,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 2,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 5,
+            "rearWing": 2,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 8,
+            "rearPressure": 2,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "britain": {
+        "dry": {
+            "frontWing": 4,
+            "rearWing": 3,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 4,
+            "frontPressure": 10,
+            "rearPressure": 4,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 5,
+            "rearWing": 4,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 9,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "belgium": {
+        "dry": {
+            "frontWing": 2,
+            "rearWing": 1,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 5,
+            "frontPressure": 8,
+            "rearPressure": 10,
+            "compound": 3
+        },
+        "wet": {
+            "frontWing": 2,
+            "rearWing": 2,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 8,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "hungary": {
+        "dry": {
+            "frontWing": 10,
+            "rearWing": 9,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 4,
+            "frontPressure": 7,
+            "rearPressure": 6,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 10,
+            "rearWing": 10,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 4,
+            "frontPressure": 10,
+            "rearPressure": 4,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "netherlands": {
+        "dry": {
+            "frontWing": 9,
+            "rearWing": 8,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 4,
+            "frontPressure": 10,
+            "rearPressure": 1,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 8,
+            "rearWing": 8,
+            "frontSuspension": 8,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 5,
+            "rearPressure": 1,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "monza": {
+        "dry": {
+            "frontWing": 1,
+            "rearWing": 1,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 5,
+            "frontPressure": 10,
+            "rearPressure": 4,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 1,
+            "rearWing": 1,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 8,
+            "rearPressure": 4,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "baku": {
+        "dry": {
+            "frontWing": 2,
+            "rearWing": 1,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 4,
+            "frontPressure": 9,
+            "rearPressure": 3,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 2,
+            "rearWing": 2,
+            "frontSuspension": 9,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 5,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "singapore": {
+        "dry": {
+            "frontWing": 10,
+            "rearWing": 9,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 3,
+            "frontPressure": 10,
+            "rearPressure": 2,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 10,
+            "rearWing": 9,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 3,
+            "frontPressure": 4,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "austin": {
+        "dry": {
+            "frontWing": 7,
+            "rearWing": 7,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 10,
+            "rearPressure": 1,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 8,
+            "rearWing": 7,
+            "frontSuspension": 10,
+            "rearSuspension": 4,
+            "rideHeight": 4,
+            "frontPressure": 9,
+            "rearPressure": 1,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "mexico": {
+        "dry": {
+            "frontWing": 6,
+            "rearWing": 4,
+            "frontSuspension": 9,
+            "rearSuspension": 1,
+            "rideHeight": 4,
+            "frontPressure": 7,
+            "rearPressure": 3,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 7,
+            "rearWing": 7,
+            "frontSuspension": 8,
+            "rearSuspension": 2,
+            "rideHeight": 4,
+            "frontPressure": 4,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "brazil": {
+        "dry": {
+            "frontWing": 5,
+            "rearWing": 4,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 3,
+            "frontPressure": 10,
+            "rearPressure": 6,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 5,
+            "rearWing": 4,
+            "frontSuspension": 10,
+            "rearSuspension": 2,
+            "rideHeight": 3,
+            "frontPressure": 9,
+            "rearPressure": 5,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 3,
+            "cornering": 4
+        }
+    },
+    "vegas": {
+        "dry": {
+            "frontWing": 1,
+            "rearWing": 1,
+            "frontSuspension": 9,
+            "rearSuspension": 4,
+            "rideHeight": 3,
+            "frontPressure": 4,
+            "rearPressure": 7,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 2,
+            "rearWing": 2,
+            "frontSuspension": 9,
+            "rearSuspension": 3,
+            "rideHeight": 3,
+            "frontPressure": 5,
+            "rearPressure": 4,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    },
+    "qatar": {
+        "dry": {
+            "frontWing": 7,
+            "rearWing": 6,
+            "frontSuspension": 10,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 10,
+            "rearPressure": 10,
+            "compound": 1
+        },
+        "wet": {
+            "frontWing": 7,
+            "rearWing": 7,
+            "frontSuspension": 8,
+            "rearSuspension": 3,
+            "rideHeight": 4,
+            "frontPressure": 7,
+            "rearPressure": 2,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 3,
+            "braking": 4,
+            "cornering": 3
+        }
+    },
+    "abuDahbi": {
+        "dry": {
+            "frontWing": 5,
+            "rearWing": 4,
+            "frontSuspension": 9,
+            "rearSuspension": 2,
+            "rideHeight": 5,
+            "frontPressure": 7,
+            "rearPressure": 4,
+            "compound": 2
+        },
+        "wet": {
+            "frontWing": 6,
+            "rearWing": 5,
+            "frontSuspension": 10,
+            "rearSuspension": 1,
+            "rideHeight": 4,
+            "frontPressure": 10,
+            "rearPressure": 3,
+            "compound": 4
+        },
+        "driver": {
+            "acceleration": 4,
+            "braking": 3,
+            "cornering": 3
+        }
+    }
+}

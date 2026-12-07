@@ -19,3 +19,4 @@ export async function loadHeadFoot() {
     const footElement = document.querySelector(".main-footer");
     renderWithTemplate(footTemplate, footElement);
 }
+

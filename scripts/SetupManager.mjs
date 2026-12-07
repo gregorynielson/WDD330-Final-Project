@@ -1,17 +1,23 @@
 import DriverAttributes from "./DriverAttributes.mjs";
+import CarAttributes from "./CarAttributes.mjs";
 
 const driver = new DriverAttributes();
+
+const car = new CarAttributes();
 
 
 
 export default class SetupManager {
-    constructor(driver) {
+    constructor(driver, car) {
         this.driver = driver;
+        this.car = car;
         this.goButton = document.getElementById("go-button");
     }
 
     init() {
         this.goButton.addEventListener("click", () =>{
+            const compound = document.querySelector(".car-stats:checked");
+            this.compoundValue = compound.value;
             this.setLocalStorage();
             window.location.href = "result.html";
         })
@@ -22,11 +28,21 @@ export default class SetupManager {
     setLocalStorage() {
         this.setupData = {
             driver: {
-                name: driver.driverName,
-                acceleration: driver.accelValue,
-                braking: driver.brakeValue,
-                cornering: driver.cornerValue,
-                consistency: driver.consistentValue
+                name: this.driver.driverName.value,
+                acceleration: this.driver.accelValue,
+                braking: this.driver.brakeValue,
+                cornering: this.driver.cornerValue,
+                consistency: this.driver.consistentValue
+            },
+            car: {
+                fwing: this.car.fwingValue,
+                rwing: this.car.rwingValue,
+                fsuspension: this.car.fsuspensionValue,
+                rsuspension: this.car.rsuspensionValue,
+                height: this.car.heightValue,
+                fpressure: this.car.fpressureValue,
+                rpressure: this.car.rpressureValue,
+                compound: this.compoundValue
             }
         };
 

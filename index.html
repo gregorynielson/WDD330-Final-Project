@@ -6,16 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Super Simulator</title>
     <link rel="stylesheet" href="css/style.css">
-    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet"> -->
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
     <script src="scripts/main.js" type="module"></script>
 </head>
 
 <body>
     <header class="main-header"></header>
     <main class="home-page">
-        <section class="hero"></section>
+        <picture>
+            <source srcset="/images/hero.webp" media="(min-width: 650px)">
+            <img class="hero" src="/images/hero-mobile.webp" alt="photo of racing driver" loading="lazy">
+        </picture>
         <h1>Super Simulator</h1>
         <h2>Setup Simulator</h2>
         <h2>Tracks</h2>

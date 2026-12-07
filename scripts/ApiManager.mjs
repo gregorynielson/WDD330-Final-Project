@@ -1,0 +1,73 @@
+
+
+export default class ApiManager {
+    constructor() {
+        this.jolpiUrl = "https://api.jolpi.ca/ergast/f1/";
+        this.circuitUrl = "https://api.jolpi.ca/ergast/f1/circuits/?limit=100";
+        this.lapUrl = "https://api.jolpi.ca/ergast/f1/2025/qualifying/?limit=100&offset=100"
+        this.version = "1.0.0";
+    }
+
+
+    async getTrackData() {
+        try {
+            const response = await fetch(`${this.jolpiUrl}circuits/?limit=100`, {
+                headers: {"User-Agent": `Super Simulator/${this.version}`}
+            });
+            if (response.ok) {
+                const data = await response.json();
+                console.log(data);
+                return data;
+            } else {
+                throw Error(await response.text())
+            }
+        } catch (error) {
+            console.log(error);
+        }
+    }
+
+    async getLapTime() {
+        let offset = 0;
+        let allResults = [];
+        let total = 0;
+        try {
+            while (offset < total || offset === 0) {
+                const response = await fetch(`${this.jolpiUrl}2025/qualifying/?limit=100&offset=${offset}`, {
+                    headers: {"User-Agent": `Super Simulator/${this.version}`}
+                });
+                if (response.ok) {
+                    const data = await response.json();
+                    allResults.push(...data.MRData.RaceTable.Races);
+                    total = Number(data.MRData.total);
+                    offset += 100;
+
+                    console.log(allResults);
+                    
+                } else {
+                    throw Error(await response.text())
+                }
+            } 
+        } catch (error) {
+            console.log(error);
+        }
+        return allResults;
+    }
+
+
+    async getSession() {
+        try {
+            const url = "https://api.openf1.org/v1/sessions?";
+            const response = await fetch(url);
+            if (response.ok) {
+                const data = await response.json();
+                console.log(data);
+            } else {
+                throw Error(await response.text());
+            }
+        } catch (error) {
+            console.log(error);
+        }
+    }
+
+
+}

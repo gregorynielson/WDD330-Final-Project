@@ -11,7 +11,7 @@ export default class TrackManager {
     async init() {
         try {
             const data = await api.getLapTime();
-            console.log(data);
+            
             data.forEach((track) => {
                 this.container.appendChild(this.createTrackCard(track));
             });

@@ -6,20 +6,16 @@ import { sessionKeyToPhoto } from "./utility.mjs";
 export default class SimulationManager {
     constructor(setupData) {
 
-        console.log("received setup data", setupData);
         this.setupData = setupData;
         this.key = "";
-        // this.sector1 = document.querySelector(".sector1");
-        // this.sector2 = document.querySelector(".sector2");
-        // this.sector3 = document.querySelector(".sector3");
-        // this.lapTime = document.querySelector(".lap-time");
+        
     }
 
     async init() {
         this.key = this.setupData.track.track;
         this.ideal = await this.getIdealStats(this.key);
 
-        // if statement to run dry vs wet compareStats function
+        
         if (this.setupData.track.condition == 1) {
             this.timeAdj = this.compareStatsDry();
         } else {
@@ -34,7 +30,6 @@ export default class SimulationManager {
         const data = await response.json();
         const track = await sessionKeyToPhoto(key);
         const idealData = data[track];
-        console.log("ideal: ", idealData);
         return idealData;
     }
 
@@ -89,14 +84,4 @@ export default class SimulationManager {
 
         return lapTimeAdj;
     }
-
-    // displayTiming(time) {
-    //     this.sector1 = document.querySelector(".sector1");
-    //     this.sector2 = document.querySelector(".sector2");
-    //     this.sector3 = document.querySelector(".sector3");
-    //     this.lapTime = document.querySelector(".lap-time");
-
-    //     this.sectorAdj = time / 3;
-    //     this.sector1.textContent = 
-    // }
 }

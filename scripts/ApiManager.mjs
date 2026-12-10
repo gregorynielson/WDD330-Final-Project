@@ -42,7 +42,7 @@ export default class ApiManager {
                     total = Number(data.MRData.total);
                     offset += 100;
 
-                    // console.log(allResults);
+                    
 
                 } else {
                     throw Error(await response.text())
@@ -61,7 +61,7 @@ export default class ApiManager {
             const response = await fetch(url);
             if (response.ok) {
                 const data = await response.json();
-                console.log(data);
+            
                 return data;
             } else {
                 throw Error(await response.text());
@@ -76,7 +76,7 @@ export default class ApiManager {
             const response = await fetch(`${this.simLapUrl}${key}&lap_number=2`);
             if (response.ok) {
                 const data = await response.json();
-                console.log(data);
+                
                 return data;
             } else {
                 throw Error(await response.text());
@@ -91,7 +91,7 @@ export default class ApiManager {
             const response = await fetch(`${this.jolpiUrl}2025/${track}/qualifying/`);
             if (response.ok) {
                 const data = await response.json();
-                console.log(data);
+                
                 return data;
             } else {
                 throw Error(await response.text());

@@ -48,11 +48,10 @@ export default class LeaderManager {
 
     async displayLittleLeaderboard(key) {
 
-        console.log("key:", key);
         const track = await sessionKeyToTrack(key);
 
         const data = await api.getLeaderboardTime(track);
-        console.log("data:", data);
+       
         const timeData = data.MRData.RaceTable.Races[0].QualifyingResults;
         timeData.slice(0, 5).forEach((driver) => {
             this.tableBody.appendChild(this.displayLeaderboard(driver));

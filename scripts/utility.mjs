@@ -11,11 +11,11 @@ export async function loadTemplate(path) {
 }
 
 export async function loadHeadFoot() {
-    const headTemplate = await loadTemplate("/partials/header.html");
+    const headTemplate = await loadTemplate("./partials/header.html");
     const headElement = document.querySelector(".main-header");
     renderWithTemplate(headTemplate, headElement);
 
-    const footTemplate = await loadTemplate("/partials/footer.html");
+    const footTemplate = await loadTemplate("./partials/footer.html");
     const footElement = document.querySelector(".main-footer");
     renderWithTemplate(footTemplate, footElement);
 
@@ -25,8 +25,6 @@ export async function loadHeadFoot() {
 export async function sessionKeyToPhoto(key) {
     const response = await fetch("./json/session-keys.json");
     const data = await response.json();
-    console.log("photo data: ", data);
-    console.log("key: ", key);
     const photo = data[key].photo;
     return photo;
 }
@@ -50,10 +48,6 @@ function initHamMenu() {
     const hambutton = document.querySelector("#menu")
     const secondnav = document.querySelector(".menu-list")
 
-
-    console.log("main", mainnav);
-    console.log("hambutton", hambutton);
-    console.log("second", secondnav);
 
     hambutton.addEventListener("click", () => {
         mainnav.classList.toggle("show");

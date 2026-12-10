@@ -34,13 +34,12 @@ export default class ResultManager {
 
     async init() {
         this.getLocalStorage();
-        console.log("local storage value:", localStorage.getItem("simSetup"));
-        console.log("parsed setup data:", this.setupData);
+        
         this.fillDriverData();
         this.fillCarData();
         this.fillTrackData();
         await leader.displayLittleLeaderboard(this.sessionKey);
-        console.log("passing to sim", this.setupData);
+        
         const sim = new SimulationManager(this.setupData);
         this.timeAdj = await sim.init();
         this.fillLapTimeData(this.timeAdj);
@@ -96,10 +95,9 @@ export default class ResultManager {
         this.sector2.textContent = sectTwo;
         this.sector3.textContent = sectThree;
 
-        console.log("target time: ", data[0].duration_sector_3);
-        console.log("adjuster:", time);
+        
         const percent = time / data[0].duration_sector_3;
-        console.log("percent", percent);
+        
 
         const timeInSec = sectOne + sectTwo + sectThree;
         const minutes = Math.floor(timeInSec / 60);

@@ -13,6 +13,8 @@ export default class DriverAttributes {
         
     }
 
+    // saves values inputed by user
+
     init() {
 
         this.accelValue = Number(this.accelSlider.value);
@@ -48,9 +50,13 @@ export default class DriverAttributes {
         });
     }
 
+    // adds driver points together
+
     calculatePoints() {
         this.attTotal = this.accelValue + this.brakeValue + this.cornerValue + this.consistentValue;
     }
+
+    // displays message to user about how many points have been used
 
     updateDisplay(total) {
         if (total > 15) {

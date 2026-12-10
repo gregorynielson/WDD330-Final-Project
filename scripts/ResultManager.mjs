@@ -32,6 +32,8 @@ export default class ResultManager {
         this.diffTime = document.querySelector(".diff-time");
     }
 
+    // gets local storage information and displays it on the page for user to see, also calculates final lap time based on user selected stats
+
     async init() {
         this.getLocalStorage();
         
@@ -45,9 +47,13 @@ export default class ResultManager {
         this.fillLapTimeData(this.timeAdj);
     }
 
+    // gets information from local storasge
+
     getLocalStorage() {
         this.setupData = JSON.parse(localStorage.getItem("simSetup"));
     }
+
+    // fills driver data on webpage from local storage
 
     fillDriverData() {
         this.accel.textContent = this.setupData.driver.acceleration;
@@ -56,6 +62,8 @@ export default class ResultManager {
         this.consistent.textContent = this.setupData.driver.consistency;
         this.name.textContent = this.setupData.driver.name;
     }
+
+    // fills car data on webpage from local storage
 
     fillCarData() {
         this.fwing.textContent = this.setupData.car.fwing;
@@ -76,14 +84,18 @@ export default class ResultManager {
         }
     }
 
+    // fills track information on webpage from local storage and adds a picture
+
     async fillTrackData() {
         this.sessionKey = this.setupData.track.track;
         const name = await sessionKeyToName(this.sessionKey);
         this.trackName.textContent = name;
         const image = await sessionKeyToPhoto(this.sessionKey);
-        this.trackImg.src = `./images/track-maps/${image}.AVIF`;
+        this.trackImg.src = `images/track-maps/${image}.AVIF`;
 
     }
+
+    // fills timing data on webpage from simulation, adds color to reflect how close to target
 
     async fillLapTimeData(time) {
         const data = await api.getSimLap(this.sessionKey);

@@ -15,6 +15,8 @@ export default class SetupManager {
         this.trackValue = document.getElementById("track-select");
     }
 
+    // when 'go' button is clicked, all the information entered on the page is set to local storage, and goes to results page
+
     init() {
         this.goButton.addEventListener("click", () => {
             const compound = document.querySelector(".car-stats:checked");
@@ -27,6 +29,8 @@ export default class SetupManager {
 
 
     }
+
+    // sets the local storage to contain the values entered in the forms
 
     setLocalStorage() {
         this.setupData = {
@@ -55,14 +59,6 @@ export default class SetupManager {
 
 
         localStorage.setItem("simSetup", JSON.stringify(this.setupData));
-    }
-
-    buttonActivator() {
-        driver.init();
-        if (driver.attTotal <= 15) {
-            goButton.disabled = false;
-            goButton.hidden = false;
-        }
     }
 
 

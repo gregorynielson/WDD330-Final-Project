@@ -12,6 +12,8 @@ export default class CarAttributes {
 
     }
 
+    // sets value to user selection
+
     init() {
         this.fwingValue = Number(this.fwing.value);
         this.rwingValue = Number(this.rwing.value);

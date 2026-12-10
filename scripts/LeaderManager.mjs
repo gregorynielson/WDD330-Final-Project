@@ -11,11 +11,13 @@ export default class LeaderManager {
         this.littleTable = document.getElementById("little-table");
     }
 
+    // on button click, a new table is formed with information pulled from api
+
     async init() {
         this.button.addEventListener("click", async () => {
             this.tableBody.replaceChildren();
             const selected = this.selectTrack.value;
-            let number = 1;
+            // let number = 1;
             const data = await api.getLeaderboardTime(selected);
             const timeData = data.MRData.RaceTable.Races[0].QualifyingResults;
             timeData.slice(0, 8).forEach((driver) => {
@@ -25,6 +27,8 @@ export default class LeaderManager {
         })
 
     }
+
+    // function to create and fill the table displayed on the leaderboard page, top 8 results
 
     displayLeaderboard(data, number) {
         const row = document.createElement("tr");
@@ -45,6 +49,8 @@ export default class LeaderManager {
         return row;
 
     }
+
+    // function create and fill leaderboard on results page, only top 5 results
 
     async displayLittleLeaderboard(key) {
 

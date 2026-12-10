@@ -9,6 +9,7 @@ export default class ApiManager {
         this.simLapUrl = "https://api.openf1.org/v1/laps?session_key="
     }
 
+    // gets data for track information
 
     async getTrackData() {
         try {
@@ -26,6 +27,8 @@ export default class ApiManager {
             console.log(error);
         }
     }
+
+    // gets data for lap times on all tracks
 
     async getLapTime() {
         let offset = 0;
@@ -54,6 +57,7 @@ export default class ApiManager {
         return allResults;
     }
 
+    // gets session key specific to track chosen by user
 
     async getSession() {
         try {
@@ -71,6 +75,8 @@ export default class ApiManager {
         }
     }
 
+    // gets the lap time used in the simulation
+
     async getSimLap(key) {
         try {
             const response = await fetch(`${this.simLapUrl}${key}&lap_number=2`);
@@ -85,6 +91,8 @@ export default class ApiManager {
             console.log(error);
         }
     }
+
+    // gets lap times and driver information for leaderboards
 
     async getLeaderboardTime(track) {
         try {

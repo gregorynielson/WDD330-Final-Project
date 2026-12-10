@@ -8,6 +8,8 @@ export default class TrackManager {
         
     }
 
+    // calls api in order to get the track name and lap time, then creates a card for each track to display
+
     async init() {
         try {
             const data = await api.getLapTime();
@@ -21,7 +23,7 @@ export default class TrackManager {
         
     }
 
-   
+    // creates a card and fills it with the information and appends it to the page
 
     createTrackCard(data) {
 
@@ -34,7 +36,7 @@ export default class TrackManager {
         const recordTime = document.createElement("p");
 
         trackName.textContent = data.Circuit.Location.country;
-        trackImg.src = `/images/track-maps/${data.Circuit.circuitId}.AVIF`;
+        trackImg.src = `images/track-maps/${data.Circuit.circuitId}.AVIF`;
         trackImg.alt = `${trackName} circuit map`;
         location.textContent = data.Circuit.circuitName;
         recordLabel.textContent = "Fastest Lap:"

@@ -11,6 +11,8 @@ export default class SimulationManager {
         
     }
 
+    // pulls ideal setups from json file and compares it to what the user selected on the setup page to get the time adjustment for final lap time
+
     async init() {
         this.key = this.setupData.track.track;
         this.ideal = await this.getIdealStats(this.key);
@@ -25,6 +27,8 @@ export default class SimulationManager {
 
     }
 
+    // pulls information from json file using specific key for what track was chosen
+
     async getIdealStats(key) {
         const response = await fetch("./json/ideal-setups.json");
         const data = await response.json();
@@ -33,9 +37,13 @@ export default class SimulationManager {
         return idealData;
     }
 
+    // gets information from local storage to compare to ideal stats
+
     getLocalStorage() {
         this.setupData = JSON.parse(localStorage.getItem("simSetup"));
     }
+
+    // compares ideal stats to chosen stats when dry weather is selected
 
     compareStatsDry() {
         let lapTime = 0;
@@ -60,6 +68,8 @@ export default class SimulationManager {
 
         return lapTime;
     }
+
+    // compares ideal stats to chosen stats when wet weather is selected
 
     compareStatsWet() {
         let lapTimeAdj = 0;

@@ -91,6 +91,7 @@ export default class ResultManager {
         const name = await sessionKeyToName(this.sessionKey);
         this.trackName.textContent = name;
         const image = await sessionKeyToPhoto(this.sessionKey);
+        
         this.trackImg.src = `images/track-maps/${image}.AVIF`;
 
     }

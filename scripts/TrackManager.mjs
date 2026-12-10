@@ -36,7 +36,8 @@ export default class TrackManager {
         const recordTime = document.createElement("p");
 
         trackName.textContent = data.Circuit.Location.country;
-        trackImg.src = `images/track-maps/${data.Circuit.circuitId}.AVIF`;
+        trackImg.src = `/WDD330-Final-Project/images/track-maps/${data.Circuit.circuitId}.AVIF`;
+        
         trackImg.alt = `${trackName} circuit map`;
         location.textContent = data.Circuit.circuitName;
         recordLabel.textContent = "Fastest Lap:"

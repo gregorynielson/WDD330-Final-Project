@@ -9,7 +9,7 @@ export default class CarAttributes {
         this.height = document.getElementById("height");
         this.fpressure = document.getElementById("fpress");
         this.rpressure = document.getElementById("rpress");
-        
+
     }
 
     init() {
@@ -20,6 +20,34 @@ export default class CarAttributes {
         this.heightValue = Number(this.height.value);
         this.fpressureValue = Number(this.fpressure.value);
         this.rpressureValue = Number(this.rpressure.value);
-        
+
+        this.fwing.addEventListener("input", (event) => {
+            this.fwingValue = Number(event.target.value);
+        });
+
+        this.rwing.addEventListener("input", (event) => {
+            this.rwingValue = Number(event.target.value);
+        });
+
+        this.fsuspension.addEventListener("input", (event) => {
+            this.fsuspensionValue = Number(event.target.value);
+        });
+
+        this.rsuspension.addEventListener("input", (event) => {
+            this.rsuspensionValue = Number(event.target.value);
+        });
+
+        this.height.addEventListener("input", (event) => {
+            this.heightValue = Number(event.target.value);
+        });
+
+        this.fpressure.addEventListener("input", (event) => {
+            this.fpressureValue = Number(event.target.value);
+        });
+
+        this.rpressure.addEventListener("input", (event) => {
+            this.rpressureValue = Number(event.target.value);
+        });
+
     }
 }

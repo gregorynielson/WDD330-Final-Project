@@ -1,0 +1,122 @@
+{
+    "9689": {
+        "photo": "albert_park",
+        "number": 1,
+        "name": "Australia"
+    },
+    "9994": {
+        "photo": "shanghai",
+        "number": 2,
+        "name": "China"
+    },
+    "10002": {
+        "photo": "suzuka",
+        "number": 3,
+        "name": "Japan"
+    },
+    "10010": {
+        "photo": "bahrain",
+        "number": 4,
+        "name": "Bahrain"
+    },
+    "10018": {
+        "photo": "jeddah",
+        "number": 5,
+        "name": "Saudi Arabia"
+    },
+    "10029": {
+        "photo": "miami",
+        "number": 6,
+        "name": "Miami, USA"
+    },
+    "9983": {
+        "photo": "imola",
+        "number": 7,
+        "name": "Imola"
+    },
+    "9975": {
+        "photo": "monaco",
+        "number": 8,
+        "name": "Monaco"
+    },
+    "9967": {
+        "photo": "catalunya",
+        "number": 9,
+        "name": "Spain"
+    },
+    "9959": {
+        "photo": "villeneuve",
+        "number": 10,
+        "name": "Canada"
+    },
+    "9951": {
+        "photo": "red_bull_ring",
+        "number": 11,
+        "name": "Austria"
+    },
+    "9943": {
+        "photo": "silverstone",
+        "number": 12,
+        "name": "Great Britain"
+    },
+    "9935": {
+        "photo": "spa",
+        "number": 13,
+        "name": "Belgium"
+    },
+    "9924": {
+        "photo": "hungaroring",
+        "number": 14,
+        "name": "Hungary"
+    },
+    "9916": {
+        "photo": "zandvoort",
+        "number": 15,
+        "name": "Netherlands"
+    },
+    "9908": {
+        "photo": "monza",
+        "number": 16,
+        "name": "Monza"
+    },
+    "9900": {
+        "photo": "baku",
+        "number": 17,
+        "name": "Baku"
+    },
+    "9892": {
+        "photo": "marina_bay",
+        "number": 18,
+        "name": "Singapore"
+    },
+    "9884": {
+        "photo": "americas",
+        "number": 19,
+        "name": "Austin, USA"
+    },
+    "9873": {
+        "photo": "rodriguez",
+        "number": 20,
+        "name": "Mexico"
+    },
+    "9865": {
+        "photo": "interlagos",
+        "number": 21,
+        "name": "Brazil"
+    },
+    "9854": {
+        "photo": "vegas",
+        "number": 22,
+        "name": "Las Vegas, USA"
+    },
+    "9846": {
+        "photo": "losail",
+        "number": 23,
+        "name": "Qatar"
+    },
+    "9835": {
+        "photo": "yas_marina",
+        "number": 24,
+        "name": "Abu Dahbi"
+    }
+}

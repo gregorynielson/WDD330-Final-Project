@@ -1,28 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Car Setup</title>
+    <title>Results - Super Simulator</title>
+    <meta name="description"
+        content="Results page for the Super Simulator application that gives the user feedback for how their driver and car setup fared on the track they chose.">
+    <meta name="author" content="Greg Nielson">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-large.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
     <script src="scripts/main.js" type="module"></script>
     <script src="scripts/result.js" type="module"></script>
 </head>
+
 <body>
     <header class="main-header"></header>
     <main class="result-page">
         <h1>Simulation Data</h1>
         <section class="result-grid">
-            <div class="result-car">
+            <div class="result-time">
+                <p>Driver Name: <span class="name-res"></span></p>
+                <p>sector 1: <span class="sector1"></span></p>
+                <p>sector 2: <span class="sector2"></span></p>
+                <p>sector 3: <span class="sector3"></span></p>
+                <p><span class="lap-time"></span></p>
+                <p>Target: <span class="diff-time"></span></p>
+            </div>
+            <div class="result-map">
+                <p><span class="track-name"></span></p>
+                <img id="track-img" src="" alt="track map">
+            </div>
+            <div class="result-driver">
                 <p>Acceleration: <span class="accel-res"></span></p>
                 <p>Braking: <span class="brake-res"></span></p>
                 <p>Cornering: <span class="corner-res"></span></p>
                 <p>Consistency: <span class="consistent-res"></span></p>
             </div>
-            <div class="result-driver">
+            <div class="result-car">
                 <p>Front Wing: <span class="fwing-res"></span></p>
                 <p>Rear Wing: <span class="rwing-res"></span></p>
                 <p>Front Suspension: <span class="fsusp-res"></span></p>
@@ -32,25 +50,19 @@
                 <p>Rear Tire Pressure: <span class="rpress-res"></span></p>
                 <p>Tire Compound: <span class="compound-res"></span></p>
             </div>
-            <div class="result-time">
-                <p>Driver Name: <span class="name-res"></span></p>
-                <p>sector 1</p>
-                <p>sector 2</p>
-                <p>sector 3</p>
-                <p>lap time</p>
-                <p>differential to record</p>
-            </div>
-            <div class="result-map">
-                <p>Track: <span class=""></span></p>
-                <img src="/images/track-maps/brazil.AVIF">
-            </div>
             <div class="result-leader">
-                <p>leaderboard</p>
+                <p>Leaderboard</p>
+                <table>
+                    <tbody id="table-fill">
+
+                    </tbody>
+                </table>
             </div>
         </section>
-        
-        
+
+
     </main>
     <footer class="main-footer"></footer>
 </body>
+
 </html>

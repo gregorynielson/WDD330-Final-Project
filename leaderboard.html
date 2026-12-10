@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboards - Super Simulator</title>
+    <meta name="description" content="Leaderboards page for the Super Simulator application with leaderboards for each track giving the top fastest laps along with the driver and team who set them.">
+    <meta name="author" content="Greg Nielson">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+    <script src="scripts/main.js" type="module"></script>
+    <script src="scripts/leaderboard.js" type="module"></script>
+</head>
+
+<body>
+    <header class="main-header"></header>
+    <main class="leader-page">
+        <h1>Leaderboards</h1>
+        <section>
+            <form>
+                <div>
+                    <label for="leaderboard-select">Select Track:</label>
+                    <select id="leaderboard-select" name="leaderboard">
+                        <option value="" disabled selected></option>
+                        <option value="24">Abu Dahbi</option>
+                        <option value="1">Australia</option>
+                        <option value="11">Austria</option>
+                        <option value="4">Bahrain</option>
+                        <option value="17">Baku</option>
+                        <option value="13">Belgium</option>
+                        <option value="21">Brazil</option>
+                        <option value="10">Canada</option>
+                        <option value="2">China</option>
+                        <option value="12">Great Britain</option>
+                        <option value="14">Hungary</option>
+                        <option value="7">Imola</option>
+                        <option value="3">Japan</option>
+                        <option value="22">Las Vegas, USA</option>
+                        <option value="20">Mexico</option>
+                        <option value="6">Miami, USA</option>
+                        <option value="8">Monaco</option>
+                        <option value="16">Monza</option>
+                        <option value="15">Netherlands</option>
+                        <option value="5">Saudi Arabia</option>
+                        <option value="18">Singapore</option>
+                        <option value="9">Spain</option>
+                        <option value="19">Texas, USA</option>
+                        <option value="23">Qatar</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="button" id="track-filter">View Leaderboard</button>
+                </div>
+            </form>
+        </section>
+        <section id="leader-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Driver</th>
+                        <th>Team</th>
+                        <th>Lap Time</th>
+                    </tr>
+                </thead>
+                <tbody id="table-fill">
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="main-footer"></footer>
+</body>
+
+</html>

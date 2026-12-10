@@ -1,0 +1,292 @@
+@media screen and (min-width: 800px) {
+
+    header {
+        display: flex;
+        justify-content: space-between;
+
+        .logo {
+            display: flex;
+        }
+
+        img {
+            max-height: 3rem;
+            padding: 1rem;
+        }
+
+        .logo a {
+            font-size: xx-large;
+            margin: 0;
+        }
+
+        nav {
+            position: static;
+            width: auto;
+            margin-right: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+
+        .nav {
+            justify-content: flex-end;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: right;
+        }
+
+        nav li {
+            padding: 0 1rem 0 1rem;
+        }
+
+        nav a {
+            display: block;
+            padding: 1rem;
+            margin-top: 0;
+            border: solid var(--primary-color);
+            border-radius: 1rem;
+        }
+
+        nav a:hover {
+            background-color: var(--primary-color);
+        }
+
+        #menu {
+            display: none;
+        }
+
+        .navigation li {
+            display: block;
+        }
+
+        .menu-list {
+            display: block;
+        }
+    }
+
+    button,
+    .home-button {
+        background-color: var(--primary-color);
+        border: solid var(--primary-color);
+        border-radius: 1rem;
+        width: 8rem;
+        color: var(--secondary-color);
+        text-decoration: none;
+        text-align: center;
+    }
+
+    button:hover,
+    .home-button:hover {
+        background-color: var(--background);
+        color: var(--primary-color);
+        border: solid var(--primary-color);
+    }
+
+    .home-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    main {
+        margin-bottom: 5rem;
+    }
+
+    .home-page {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "hero hero hero"
+            "title title title"
+            "setup track leader"
+            "setupimg trackimg leaderimg";
+        grid-gap: 1rem;
+
+        picture {
+            grid-area: hero;
+        }
+
+        h1 {
+            grid-area: title;
+        }
+
+        .setup-grid {
+            grid-area: setup;
+        }
+
+        .track-grid {
+            grid-area: track;
+        }
+
+        .leader-grid {
+            grid-area: leader;
+        }
+
+        .home-start {
+            grid-area: setupimg;
+        }
+
+        .home-track {
+            grid-area: trackimg;
+        }
+
+        .home-leader {
+            grid-area: leaderimg;
+        }
+
+        div {
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    .setup-page {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "title title title"
+            "driverh2 carh2 trackh2"
+            "driverslide carslide trackcond"
+            "button button button";
+
+        h1 {
+            grid-area: title;
+        }
+
+        .driver-grid {
+            grid-area: driverh2;
+        }
+
+        .driver-slider {
+            grid-area: driverslide;
+        }
+
+        .car-grid {
+            grid-area: carh2;
+        }
+
+        .car-slider {
+            grid-area: carslide;
+        }
+
+        .track-grid {
+            grid-area: trackh2;
+        }
+
+        .trackcond {
+            grid-area: trackcond;
+        }
+
+        .starter {
+            grid-area: button;
+        }
+
+    }
+
+    .result-page {
+
+        .result-grid {
+            grid-template-columns: 2fr 3fr 2fr;
+            grid-template-areas:
+                "driver time car"
+                "map leader car";
+        }
+
+        .result-time {
+            grid-area: time;
+        }
+
+        .result-map {
+            grid-area: map;
+        }
+
+        .result-car {
+            grid-area: car;
+        }
+
+        .result-driver {
+            grid-area: driver;
+        }
+
+        .result-leader {
+            grid-area: leader;
+        }
+    }
+
+    .track-page {
+        /* h1 {
+            margin-bottom: 3rem;
+            text-align: center;
+        } */
+
+        #track-cards {
+
+            /* display: grid; */
+            grid-template-columns: 1fr 1fr 1fr;
+            /* text-align: center;
+            grid-gap: 1rem; */
+
+            img {
+                width: 100%
+            }
+
+            /* div {
+                border: solid var(--background);
+            }
+
+            div:hover {
+                border: solid grey;
+            }
+
+            h2 {
+                text-decoration: underline var(--primary-color) 3px;
+            } */
+        }
+    }
+
+    /* .leader-page {
+        h1 {
+            text-align: center;
+        }
+
+        section form {
+            display: flex;
+            justify-content: center;
+            padding: 2rem 1rem 2rem 1rem;
+        }
+
+        section form div {
+            padding: 0rem 2rem 0rem 2rem;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+
+        th {
+            text-decoration: underline var(--primary-color) 2px;
+            padding: 1rem 3rem;
+
+        }
+
+        td {
+            text-align: center;
+            padding: 0.3rem 1rem;
+            border-collapse: collapse;
+            border: 1px solid grey;
+
+        }
+    } */
+
+
+    footer {
+        text-align: left;
+    }
+}

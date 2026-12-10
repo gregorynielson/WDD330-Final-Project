@@ -12,17 +12,20 @@ export default class SetupManager {
         this.driver = driver;
         this.car = car;
         this.goButton = document.getElementById("go-button");
+        this.trackValue = document.getElementById("track-select");
     }
 
     init() {
-        this.goButton.addEventListener("click", () =>{
+        this.goButton.addEventListener("click", () => {
             const compound = document.querySelector(".car-stats:checked");
+            const condition = document.querySelector("input[name='weather-choice']:checked");
             this.compoundValue = compound.value;
+            this.conditionValue = condition.value;
             this.setLocalStorage();
             window.location.href = "result.html";
         })
 
-        
+
     }
 
     setLocalStorage() {
@@ -43,6 +46,10 @@ export default class SetupManager {
                 fpressure: this.car.fpressureValue,
                 rpressure: this.car.rpressureValue,
                 compound: this.compoundValue
+            },
+            track: {
+                track: this.trackValue.value,
+                condition: this.conditionValue
             }
         };
 
@@ -55,8 +62,8 @@ export default class SetupManager {
         if (driver.attTotal <= 15) {
             goButton.disabled = false;
             goButton.hidden = false;
-            }
+        }
     }
 
-    
+
 }

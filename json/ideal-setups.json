@@ -1,5 +1,5 @@
 {
-    "australia": {
+    "albert_park": {
         "dry": {
             "frontWing": 4,
             "rearWing": 2,
@@ -26,7 +26,7 @@
             "cornering": 4
         }
     },
-    "china": {
+    "shanghai": {
         "dry": {
             "frontWing": 6,
             "rearWing": 4,
@@ -53,7 +53,7 @@
             "cornering": 4
         }
     },
-    "japan": {
+    "suzuka": {
         "dry": {
             "frontWing": 6,
             "rearWing": 2,
@@ -107,7 +107,7 @@
             "cornering": 3
         }
     },
-    "saudi-arabia": {
+    "jeddah": {
         "dry": {
             "frontWing": 2,
             "rearWing": 1,
@@ -215,7 +215,7 @@
             "cornering": 3
         }
     },
-    "spain": {
+    "catalunya": {
         "dry": {
             "frontWing": 7,
             "rearWing": 6,
@@ -242,7 +242,7 @@
             "cornering": 4
         }
     },
-    "canada": {
+    "villeneuve": {
         "dry": {
             "frontWing": 4,
             "rearWing": 4,
@@ -269,7 +269,7 @@
             "cornering": 3
         }
     },
-    "austria": {
+    "red_bull_ring": {
         "dry": {
             "frontWing": 4,
             "rearWing": 2,
@@ -296,7 +296,7 @@
             "cornering": 3
         }
     },
-    "britain": {
+    "silverstone": {
         "dry": {
             "frontWing": 4,
             "rearWing": 3,
@@ -323,7 +323,7 @@
             "cornering": 4
         }
     },
-    "belgium": {
+    "spa": {
         "dry": {
             "frontWing": 2,
             "rearWing": 1,
@@ -350,7 +350,7 @@
             "cornering": 3
         }
     },
-    "hungary": {
+    "hungaroring": {
         "dry": {
             "frontWing": 10,
             "rearWing": 9,
@@ -377,7 +377,7 @@
             "cornering": 3
         }
     },
-    "netherlands": {
+    "zandvoort": {
         "dry": {
             "frontWing": 9,
             "rearWing": 8,
@@ -458,7 +458,7 @@
             "cornering": 3
         }
     },
-    "singapore": {
+    "marina_bay": {
         "dry": {
             "frontWing": 10,
             "rearWing": 9,
@@ -485,7 +485,7 @@
             "cornering": 3
         }
     },
-    "austin": {
+    "americas": {
         "dry": {
             "frontWing": 7,
             "rearWing": 7,
@@ -512,7 +512,7 @@
             "cornering": 4
         }
     },
-    "mexico": {
+    "rodriguez": {
         "dry": {
             "frontWing": 6,
             "rearWing": 4,
@@ -539,7 +539,7 @@
             "cornering": 3
         }
     },
-    "brazil": {
+    "interlagos": {
         "dry": {
             "frontWing": 5,
             "rearWing": 4,
@@ -593,7 +593,7 @@
             "cornering": 3
         }
     },
-    "qatar": {
+    "losail": {
         "dry": {
             "frontWing": 7,
             "rearWing": 6,
@@ -620,7 +620,7 @@
             "cornering": 3
         }
     },
-    "abuDahbi": {
+    "yas_marina": {
         "dry": {
             "frontWing": 5,
             "rearWing": 4,

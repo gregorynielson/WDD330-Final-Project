@@ -4,11 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Driver Attributes</title>
+    <title>Setup - Super Simulator</title>
+    <meta name="description"
+        content="Setup page for the Super Simulator application giving the user the ability to assign attributes to their driver, set up their car, and select which track to run the simulation.">
+    <meta name="author" content="Greg Nielson">
     <link rel="stylesheet" href="css/style.css">
-    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="css/style-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet"> -->
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
     <script src="scripts/main.js" type="module"></script>
     <script src="scripts/setup.js" type="module"></script>
 </head>
@@ -17,15 +21,12 @@
     <header class="main-header"></header>
     <main class="setup-page">
         <h1>Setup the Simulator</h1>
-        <h2>Configure Your Driver</h2>
-        <h2>Setup Your Car</h2>
-        <h2>Select The Track</h2>
-        <section>
-            
+        <h2 class="driver-grid">Configure Your Driver</h2>
+        <section class="driver-slider">
             <form class="config-driver">
                 <div class="range-name">
                     <label for="name">Driver Name</label>
-                    <input type="text" id="name">
+                    <input type="text" id="name" required>
                 </div>
                 <div class="range">
                     <label for="acceleration">Acceleration</label>
@@ -82,7 +83,8 @@
                 <p class="points-left"></p>
             </form>
         </section>
-        <section>
+        <h2 class="car-grid">Setup Your Car</h2>
+        <section class="car-slider">
             <form class="setup-car">
                 <div class="range">
                     <label for="fwing">Front Wing</label>
@@ -130,34 +132,70 @@
                 <div class="radio-group">
                     <label for="soft" class="radio-button">
                         <span>Soft</span>
-                        <input type="radio" class="car-stats" id="soft" value="1">
+                        <input type="radio" class="car-stats" id="soft" value="1" required>
                     </label>
-                    
+
                     <label for="medium" class="radio-button">
                         <span>Medium</span>
-                        <input type="radio" class="car-stats" id="medium" value="2">
+                        <input type="radio" class="car-stats" id="medium" value="2" required>
                     </label>
-                    
+
                     <label for="hard" class="radio-button">
                         <span>Hard</span>
-                        <input type="radio" class="car-stats" id="hard" value="3">
+                        <input type="radio" class="car-stats" id="hard" value="3" required>
                     </label>
-                    
+
                     <label for="wet" class="radio-button">
                         <span>Wet</span>
-                        <input type="radio" class="car-stats" id="wet" value="4">
+                        <input type="radio" class="car-stats" id="wet" value="7" required>
                     </label>
-                    
+
                 </div>
-                
+
             </form>
         </section>
-        <section>
+        <h2 class="track-grid">Select The Track</h2>
+        <section class="trackcond">
             <form class="selector">
-                <select id="track-select">
-                    <option value="">Choose a track</option>
+                <select id="track-select" required>
+                    <option value="" disabled selected>Choose a track</option>
+                    <option value="9835">Abu Dahbi</option>
+                    <option value="9689">Australia</option>
+                    <option value="9951">Austria</option>
+                    <option value="10010">Bahrain</option>
+                    <option value="9900">Baku</option>
+                    <option value="9935">Belgium</option>
+                    <option value="9865">Brazil</option>
+                    <option value="9959">Canada</option>
+                    <option value="9994">China</option>
+                    <option value="9943">Great Britain</option>
+                    <option value="9924">Hungary</option>
+                    <option value="9983">Imola</option>
+                    <option value="10002">Japan</option>
+                    <option value="9854">Las Vegas, USA</option>
+                    <option value="9873">Mexico</option>
+                    <option value="10029">Miami, USA</option>
+                    <option value="9975">Monaco</option>
+                    <option value="9908">Monza</option>
+                    <option value="9916">Netherlands</option>
+                    <option value="10018">Saudi Arabia</option>
+                    <option value="9892">Singapore</option>
+                    <option value="9967">Spain</option>
+                    <option value="9884">Texas, USA</option>
+                    <option value="9846">Qatar</option>
                 </select>
-            
+                <div>
+                    <label class="conditions">
+                        <input type="radio" name="weather-choice" id="dry" value="1" required>
+                        <img src="./images/sun.svg" alt="sun icon">
+                    </label>
+                    <label class="conditions">
+                        <input type="radio" name="weather-choice" id="wet" value="2" required>
+                        <img src="./images/rain.svg" alt="rain icon">
+                    </label>
+                </div>
+
+
             </form>
         </section>
         <button type="button" class="starter" id="go-button">Run Simulation</button>
